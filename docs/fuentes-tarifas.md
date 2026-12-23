@@ -1,13 +1,13 @@
 # Fuentes de las tarifas de referencia
 
-Las páginas de `/tarifas/` solo citan valores publicados por una entidad identificable, con fecha. Cada cifra del sitio tiene que poder encontrarse en una de estas fuentes. Última verificación: **11/11/2026**.
+Las páginas de `/tarifas/` solo citan valores publicados por una entidad identificable, con fecha. Cada cifra del sitio tiene que poder encontrarse en una de estas fuentes. Última verificación: **23/12/2026**.
 
 | Fuente | Qué publica | Vigencia leída | Dónde se usa | URL |
 |---|---|---|---|---|
-| CPCIBA (Consejo Profesional de Ciencias Informáticas de la Provincia de Buenos Aires) | Honorario mensual y hora mínima y máxima por rol, en pesos | "Actualización Noviembre 2026" | programador, diseñador, community manager, índice | https://plataforma.cpciba.org.ar/autogestion/honorarios (datos en `/autogestion/honorarios/index_table/`) |
-| CTPCBA (Colegio de Traductores Públicos de la Ciudad de Buenos Aires) | Aranceles mínimos orientativos: por palabra, por foja, por minuto | 1/9/2026 | traductor, índice (subtitulado) | https://www.traductores.org.ar/matriculados/aranceles-orientativos/ |
-| AATI (Asociación Argentina de Traductores e Intérpretes) | Aranceles orientativos mínimos por palabra | 10/10/2026 | traductor | https://aati.org.ar/aranceles-orientativos |
-| FCEDU-UNER y SETPyC | Tarifario sugerido de periodismo y comunicación (Entre Ríos), bandas mínimas | "Actualización AGOSTO 2026" | diseñador, community manager, índice (redacción y video) | https://www.fcedu.uner.edu.ar/wp-content/uploads/2026/08/Tarifario-Agosto.pdf |
+| CPCIBA (Consejo Profesional de Ciencias Informáticas de la Provincia de Buenos Aires) | Honorario mensual y hora mínima y máxima por rol, en pesos | "Actualización Diciembre 2026" | programador, diseñador, community manager, índice | https://plataforma.cpciba.org.ar/autogestion/honorarios (datos en `/autogestion/honorarios/index_table/`) |
+| CTPCBA (Colegio de Traductores Públicos de la Ciudad de Buenos Aires) | Aranceles mínimos orientativos: por palabra, por foja, por minuto | 1/9/2026 (ya está publicado el de 1/1/2027) | traductor, índice (subtitulado) | https://www.traductores.org.ar/matriculados/aranceles-orientativos/ |
+| AATI (Asociación Argentina de Traductores e Intérpretes) | Aranceles orientativos mínimos por palabra | 10/12/2026 | traductor | https://aati.org.ar/aranceles-orientativos |
+| FCEDU-UNER y SETPyC | Tarifario sugerido de periodismo y comunicación (Entre Ríos), bandas mínimas | "Actualización DICIEMBRE 2026" | diseñador, community manager, índice (redacción y video) | https://www.fcedu.uner.edu.ar/wp-content/uploads/2026/12/Tarifario-Diciembre.pdf |
 
 La encuesta de sueldos de Sysarmy y openqube está enlazada desde la página de programador como lectura, sin cifras.
 
