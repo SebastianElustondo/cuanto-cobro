@@ -5,6 +5,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). V
 ## [Sin publicar]
 
 ### Cambiado
+- `/tarifas/traductor` y `/tarifas/`: aranceles del CTPCBA vigentes desde el 1/1/2027 (alrededor de +10 %), con los ejemplos recalculados y el año de los títulos de la página de traductor en 2027.
 - `/tarifas/`: valores del CPCIBA llevados de noviembre a diciembre de 2026 (+1,9 %), también en los ejemplos y los enlaces precargados.
 - `/tarifas/`: tarifario de la FCEDU-UNER de diciembre de 2026 (antes, agosto) y vigencia de la AATI desde el 10/12/2026, sin cambio de valores.
 - `sitemap.xml`: fechas de modificación reales y sin las páginas de privacidad.
