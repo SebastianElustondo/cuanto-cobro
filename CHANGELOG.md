@@ -5,6 +5,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). V
 ## [Sin publicar]
 
 ### Cambiado
+- `/tarifas/`: valores del CPCIBA llevados de noviembre a diciembre de 2026 (+1,9 %), también en los ejemplos y los enlaces precargados.
 - `sitemap.xml`: fechas de modificación reales y sin las páginas de privacidad.
 - Código sin comentarios en JS, CSS y HTML (123 quitados); las explicaciones viven en el README y el CHANGELOG, y la procedencia de las escalas del monotributo pasó a los campos `fuente` y `vigencia`.
 
